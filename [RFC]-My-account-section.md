@@ -4,7 +4,7 @@ The _my account_ section is restricted to logged users. A _my account_ link appe
 
 ## Features
 ### Your information
-Allows the user to edit his information : firstname, lastname, email...
+Allows the user to edit his information : firstname, lastname, email and his billing address (see further)...
 
 ### Your password
 Allows the user to change his password.
@@ -18,6 +18,11 @@ Allows the user to store his different addresses. A user has :
 These addresses will be used during the order process : the user will be able to choose between them.
 
 The default shipping address appears first. The billing address appears second. The others addresses follows in their descendant order of creation.
+
+Actions available :
+* delete the address (the billing address can not be deleted) after having validated a confirmation dialog
+* edit the address (editing the billing address redirect to the _Your information_ section) : opens a popin allowing to edit the address
+* use the address as default shipping address
 
 ### Wish list
 Allows the user to retrieve the products he added to his wish list. Several actions are available :
