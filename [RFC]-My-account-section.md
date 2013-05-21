@@ -103,16 +103,17 @@ The Details link opens a popin that lists all the product of this saved cart. Tw
 
 ### Your information
 * import (or customize) `FOSUserBundle` routes (Profile)
-* customize `FOSUserBundle` templates (Profile)
+* override `FOSUserBundle` templates (Profile)
 
 ### Your password
 * import (or customize) `FOSUserBundle` routes (ChangePassword)
-* customize `FOSUserBundle` templates (ChangePassword)
+* override `FOSUserBundle` templates (ChangePassword)
 
 ### Address book
 * a user has several addresses : add a one-to-one unidirectional relationship from `User` to `Sylius\Bundle\AddressingBundle\Model\AddressInterface`
 * a user has one billing address : add a one-to-many relationship with joined table from `User` to `Sylius\Bundle\AddressingBundle\Model\AddressInterface`
 * a user has one default shipping address : add a one-to-many unidirectional with joined table relationship from `User` to `Sylius\Bundle\AddressingBundle\Model\AddressInterface`
+* adding a small template in `SyliusAddressingBundle` to display one address (can be easily overridden in the app if needed) 
  
 ### Wish list
 **TODO**
