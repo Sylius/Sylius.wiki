@@ -3,14 +3,15 @@
   * `Order::setCurrency(CurrencyContext::getCurrency())` : set the Currency (from the context) to the Order (from the event)
 
 ## Cart Change
-* `RefreshCartListener::onCartChange` (priority 255)
+* `RefreshCartListener::refreshCart` (priority 255)
   * `Order:calculateTotal` : refreshes the order
-* `OrderTaxationListener::onCartChange`
+* `OrderTaxationListener::applyTaxes`
   * `TaxationProcessor::applyTaxes` : matches the tax zone with shipping address if any, and handle TaxAdjustments
+  * `Order::calculateTotal` : refreshes the order
 * `OrderPromotionListener::processOrderPromotion` (priority -50)
   * `PromotionProcessor::process(Order)` : reverts all already applied promotions, and then apply eligible promotions
   * `Order::calculateTotal` : refreshes the order
-* `OrderInventoryListener::onCartChange` (priority -100)
+* `OrderInventoryListener::createInventoryUnits` (priority -100)
   * `InventoryHandler::processInventoryUnits` : creates inventory units according to order items, with state `in_cart`
 
 ## Security Step
@@ -24,7 +25,7 @@
 ## Addressing Step
 ### Addressing Initialize
 ### Addressing Pre Complete
-* `OrderTaxation::onCartChange` (idem as for event Cart Change)
+* `OrderTaxation::applyTaxes` (idem as for event Cart Change)
   * `TaxationProcessor::applyTaxes` : matches the tax zone with shipping address if any, and handle TaxAdjustments
 * `OrderPromotionListener::processOrderPromotion` (idem as for event Cart Change)
   * `PromotionProcessor::process(Order)` : reverts all already applied promotions, and then apply eligible promotions
@@ -46,9 +47,9 @@
 ## Finalize Step
 ### Finalize Initialize
 ### Finalize Pre Complete
-* `OrderInventory::onFinalizePreComplete`
+* `OrderInventory::updateInventoryUnits`
   * `InventoryHandler::updateInventory(Order)` : change inventory units state to `sold` and decrease stock (via `InventoryOperator::decrease`)
-* `OrderStateListener::onCheckoutFinalizePreComplete`
+* `OrderStateListener::resolveOrderStates`
   * `StateResolver::resolvePaymentState(Order)` : define order PaymentState according to payment state
   * `StateResolver::resolveShippingState(Order)` : define order ShippingState according to shipment states
 
