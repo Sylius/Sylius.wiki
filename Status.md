@@ -1,0 +1,151 @@
+## Successful Order
+
+<table>
+<tr>
+ <th>Action</th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/OrderBundle/Model/OrderStates.php">Order Status</a></th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/PaymentsBundle/Model/PaymentInterface.php">Payment Status</a></th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/InventoryBundle/Model/InventoryUnitInterface.php">Inventory Units Status</a></th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/ShippingBundle/Model/ShipmentInterface.php">Shipments Status</a></th>
+ <th>Note</th>
+</tr>
+<tr>
+ <td>Add item to cart</td>
+ <td>cart</td>
+ <td></td>
+ <td>checkout</td>
+ <td></td>
+ <td>Payment and Shipment not created yet</td>
+</tr>
+<tr>
+ <td>Checkout process</td>
+ <td>cart</td>
+ <td>new</td>
+ <td>checkout</td>
+ <td>checkout</td>
+ <td>Payment and Shipment are created</td>
+</tr>
+<tr>
+ <td>Checkout finished (not paid)</td>
+ <td>pending</td>
+ <td>new</td>
+ <td>on-hold</td>
+ <td>on-hold</td>
+ <td>Inventory units and shipments are locked via on-hold status</td>
+</tr>
+<tr>
+ <td>Payment received</td>
+ <td>confirmed</td>
+ <td>completed</td>
+ <td>sold</td>
+ <td>ready</td>
+ <td>Notified by paypal, be2bill, etc.</td>
+</tr>
+<tr>
+ <td>Shipping</td>
+ <td>shipped</td>
+ <td>completed</td>
+ <td>sold</td>
+ <td>shipped</td>
+ <td>Shipments shipped</td>
+</tr>
+<tr>
+ <td colspan="6">_Addition if an item is returned_</td>
+</tr>
+<tr>
+ <td>Return item</td>
+ <td>(partially_)returned</td>
+ <td>completed</td>
+ <td>sold or returned</td>
+ <td>(partially)_returned</td>
+ <td></td>
+</tr>
+</table>
+
+## Payment not received
+<table>
+<tr>
+ <th>Action</th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/OrderBundle/Model/OrderStates.php">Order Status</a></th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/PaymentsBundle/Model/PaymentInterface.php">Payment Status</a></th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/InventoryBundle/Model/InventoryUnitInterface.php">Inventory Units Status</a></th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/ShippingBundle/Model/ShipmentInterface.php">Shipments Status</a></th>
+ <th>Note</th>
+</tr>
+<tr>
+ <td>Add item to cart</td>
+ <td>cart</td>
+ <td></td>
+ <td>checkout</td>
+ <td></td>
+ <td>Payment and Shipment not created yet</td>
+</tr>
+<tr>
+ <td>Checkout process</td>
+ <td>cart</td>
+ <td>new</td>
+ <td>checkout</td>
+ <td>checkout</td>
+ <td>Payment and Shipment are created</td>
+</tr>
+<tr>
+ <td>Checkout finished (not paid)</td>
+ <td>pending</td>
+ <td>new</td>
+ <td>on-hold</td>
+ <td>on-hold</td>
+ <td>Inventory units and shipments are locked via on-hold status</td>
+</tr>
+<tr>
+ <td>Time out after payment not received</td>
+ <td>abandoned</td>
+ <td>void</td>
+ <td>(deleted)</td>
+ <td>(deleted)</td>
+ <td>Action by cron, fixed time after a delay of payment not received.</td>
+</tr>
+</table>
+
+## Order Cancelled
+<table>
+<tr>
+ <th>Action</th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/OrderBundle/Model/OrderStates.php">Order Status</a></th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/PaymentsBundle/Model/PaymentInterface.php">Payment Status</a></th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/InventoryBundle/Model/InventoryUnitInterface.php">Inventory Units Status</a></th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/ShippingBundle/Model/ShipmentInterface.php">Shipments Status</a></th>
+ <th>Note</th>
+</tr>
+<tr>
+ <td>Add item to cart</td>
+ <td>cart</td>
+ <td></td>
+ <td>checkout</td>
+ <td></td>
+ <td>Payment and Shipment not created yet</td>
+</tr>
+<tr>
+ <td>Checkout process</td>
+ <td>cart</td>
+ <td>new</td>
+ <td>checkout</td>
+ <td>checkout</td>
+ <td>Payment and Shipment are created</td>
+</tr>
+<tr>
+ <td>Checkout finished (not paid)</td>
+ <td>pending</td>
+ <td>new</td>
+ <td>on-hold</td>
+ <td>on-hold</td>
+ <td>Inventory units and shipments are locked via on-hold status</td>
+</tr>
+<tr>
+ <td>Order Cancelled</td>
+ <td>cancelled</td>
+ <td>void</td>
+ <td>(deleted)</td>
+ <td>(deleted)</td>
+ <td>Order cancelled by user or admin</td>
+</tr>
+</table>
