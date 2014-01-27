@@ -50,7 +50,7 @@
  <td>Shipments shipped</td>
 </tr>
 <tr>
- <td colspan="6">_Addition if an item is returned_</td>
+ <td colspan="6"><i>Addition if an item is returned</i></td>
 </tr>
 <tr>
  <td>Return item</td>
