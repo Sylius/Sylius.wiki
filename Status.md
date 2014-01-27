@@ -31,7 +31,7 @@
  <td>new</td>
  <td>on-hold</td>
  <td>on-hold</td>
- <td>Inventory units and shipments are locked via on-hold status</td>
+ <td>Inventory units and shipments are locked via on-hold status. Order `completedAt` attribute is filled.</td>
 </tr>
 <tr>
  <td>Payment received</td>
@@ -94,7 +94,7 @@
  <td>new</td>
  <td>on-hold</td>
  <td>on-hold</td>
- <td>Inventory units and shipments are locked via on-hold status</td>
+ <td>Inventory units and shipments are locked via on-hold status. Order `completedAt` attribute is filled.</td>
 </tr>
 <tr>
  <td>Time out after payment not received</td>
@@ -138,7 +138,7 @@
  <td>new</td>
  <td>on-hold</td>
  <td>on-hold</td>
- <td>Inventory units and shipments are locked via on-hold status</td>
+ <td>Inventory units and shipments are locked via on-hold status. Order `completedAt` attribute is filled.</td>
 </tr>
 <tr>
  <td>Order Cancelled</td>
