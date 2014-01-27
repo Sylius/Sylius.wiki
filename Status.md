@@ -28,7 +28,7 @@
 <tr>
  <td>Checkout finished (not paid)</td>
  <td>pending</td>
- <td>new</td>
+ <td>processing</td>
  <td>on-hold</td>
  <td>on-hold</td>
  <td>Inventory units and shipments are locked via on-hold status. Order `completedAt` attribute is filled.</td>
@@ -55,7 +55,7 @@
 <tr>
  <td>Return item</td>
  <td>(partially_)returned</td>
- <td>completed</td>
+ <td>completed or returned</td>
  <td>sold or returned</td>
  <td>(partially)_returned</td>
  <td></td>
@@ -91,7 +91,7 @@
 <tr>
  <td>Checkout finished (not paid)</td>
  <td>pending</td>
- <td>new</td>
+ <td>processing</td>
  <td>on-hold</td>
  <td>on-hold</td>
  <td>Inventory units and shipments are locked via on-hold status. Order `completedAt` attribute is filled.</td>
@@ -135,7 +135,7 @@
 <tr>
  <td>Checkout finished (not paid)</td>
  <td>pending</td>
- <td>new</td>
+ <td>processing</td>
  <td>on-hold</td>
  <td>on-hold</td>
  <td>Inventory units and shipments are locked via on-hold status. Order `completedAt` attribute is filled.</td>
