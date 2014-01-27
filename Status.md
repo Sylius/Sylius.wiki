@@ -143,10 +143,10 @@
 <tr>
  <td>Payment cancelled or failed</td>
  <td>cart</td>
- <td>void</td>
+ <td>cancelled or failed</td>
  <td>checkout</td>
  <td>checkout</td>
- <td>Revert the order at a "cart" status: release inventory units but keep everything in the cart for a new payment (after modification of the cart or not)</td>
+ <td>Revert the order at a "cart" status: release inventory units but keep everything in the cart for a new payment (after modification of the cart or not). Keep in mind that all payment statuses are logged in PaymentLog for follow up.</td>
 </tr>
 </table>
 
