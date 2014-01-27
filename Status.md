@@ -55,7 +55,7 @@
 <tr>
  <td>Return item</td>
  <td>(partially_)returned</td>
- <td>completed or (partially_)returned</td>
+ <td>completed or (partially_)refunded</td>
  <td>sold or returned</td>
  <td>(partially)_returned</td>
  <td></td>
