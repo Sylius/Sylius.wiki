@@ -106,6 +106,50 @@
 </tr>
 </table>
 
+## Payment cancelled or failed
+<table>
+<tr>
+ <th>Action</th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/OrderBundle/Model/OrderStates.php">Order Status</a></th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/PaymentsBundle/Model/PaymentInterface.php">Payment Status</a></th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/InventoryBundle/Model/InventoryUnitInterface.php">Inventory Units Status</a></th>
+ <th><a href="https://github.com/Sylius/Sylius/blob/master/src/Sylius/Bundle/ShippingBundle/Model/ShipmentInterface.php">Shipments Status</a></th>
+ <th>Note</th>
+</tr>
+<tr>
+ <td>Add item to cart</td>
+ <td>cart</td>
+ <td></td>
+ <td>checkout</td>
+ <td></td>
+ <td>Payment and Shipment not created yet</td>
+</tr>
+<tr>
+ <td>Checkout process</td>
+ <td>cart</td>
+ <td>new</td>
+ <td>checkout</td>
+ <td>checkout</td>
+ <td>Payment and Shipment are created</td>
+</tr>
+<tr>
+ <td>Checkout finished (not paid)</td>
+ <td>pending</td>
+ <td>new</td>
+ <td>on-hold</td>
+ <td>on-hold</td>
+ <td>Inventory units and shipments are locked via on-hold status. Order `completedAt` attribute is filled.</td>
+</tr>
+<tr>
+ <td>Payment cancelled or failed</td>
+ <td>cart</td>
+ <td>void</td>
+ <td>checkout</td>
+ <td>checkout</td>
+ <td>Revert the order at a "cart" status: release inventory units but keep everything in the cart for a new payment (after modification of the cart or not)</td>
+</tr>
+</table>
+
 ## Order Cancelled
 <table>
 <tr>
