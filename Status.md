@@ -97,12 +97,20 @@
  <td>Inventory units and shipments are locked via on-hold status. Order `completedAt` attribute is filled.</td>
 </tr>
 <tr>
- <td>Time out after payment not received</td>
+ <td>Time out short after payment not received</td>
+ <td>cart</td>
+ <td>void</td>
+ <td>checkout</td>
+ <td>checkout</td>
+ <td>Use case: visitor didn't pay in like 15min. We release inventory units but keep its cart. Action by cron, fixed time after a delay of payment not received.</td>
+</tr>
+<tr>
+ <td>Time out 2 after payment not received</td>
  <td>abandoned</td>
  <td>void</td>
  <td>(deleted)</td>
  <td>(deleted)</td>
- <td>Action by cron, fixed time after a delay of payment not received.</td>
+ <td>Use case: visitor didn't pay in like 1 day. We consider his cart as abandoned and if he returns, a new cart will be created. Action by cron, fixed time after a delay of payment not received.</td>
 </tr>
 </table>
 
