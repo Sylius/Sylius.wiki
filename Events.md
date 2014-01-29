@@ -1,6 +1,8 @@
 ## Cart Initialize
 * `OrderCurrencyListener::processOrderCurrency`
   * `Order::setCurrency(CurrencyContext::getCurrency())` : set the Currency (from the context) to the Order (from the event)
+* `OrderUserListener::setOrderUser`
+  * `Order::setUser(User)` : set the current user (from the context) to the current Order (from the event)
 
 ## Cart Change
 * `RefreshCartListener::refreshCart` (priority 255)
@@ -15,7 +17,7 @@
   * `InventoryHandler::processInventoryUnits` : creates inventory units according to order items, with state `in_cart`
 
 ## Security Step
-### Security Completed
+### Security Pre Complete
 * `OrderUserListener::setOrderUser`
   * `Order::setUser(User)` : set the current user (from the context) to the current Order (from the event)
 
@@ -64,9 +66,17 @@
 ### Payment Pre Complete
 
 ## Order Pre Create
-* `OrderShippingListener::processShipmentStates`
-  * `ShipmentFactory::updateShipmentStates(Order)` : update shipment states from `checkout` to `ready`
 * `CouponUsageListener::handleCouponUsage`
   * `Order::getPromotionCoupon()::incrementUsed()` : increment the usage number of the attached coupon
 * `OrderNumberListener::generateOrderNumber` (priority 10)
   * `OrderNumberGenerator::generate(Order)` : generate and assign a unique number to the Order
+* `OrderNumberListener::generateOrderNumber` (priority 10)
+  * `OrderNumberGenerator::generate(Order)` : generate and assign a unique number to the Order 
+
+## Payment state pre change
+* `CompleteOrderListener::completeOrder`
+  * `Order::complete()` : completes Order
+
+## Order Pre Pay (when an order receive payment)
+* `OrderShippingListener::processShipmentStates`
+  * `ShipmentFactory::updateShipmentStates(Order)` : update shipment states from `checkout` to `ready`
