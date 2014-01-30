@@ -70,12 +70,12 @@
   * `Order::getPromotionCoupon()::incrementUsed()` : increment the usage number of the attached coupon
 * `OrderNumberListener::generateOrderNumber` (priority 10)
   * `OrderNumberGenerator::generate(Order)` : generate and assign a unique number to the Order
-* `OrderNumberListener::generateOrderNumber` (priority 10)
-  * `OrderNumberGenerator::generate(Order)` : generate and assign a unique number to the Order 
-
-## Payment state pre change
 * `CompleteOrderListener::completeOrder`
   * `Order::complete()` : completes Order
+
+## Payment state pre change
+* `OrderPaymentListener::updateOrderOnPayment`
+  * Dispatch event `sylius.order.pre_pay` is payment is completed
 
 ## Order Pre Pay (when an order receive payment)
 * `OrderShippingListener::processShipmentStates`
