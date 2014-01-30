@@ -75,7 +75,7 @@
 
 ## Payment state pre change
 * `OrderPaymentListener::updateOrderOnPayment`
-  * Dispatch event `sylius.order.pre_pay` is payment is completed
+  * Dispatch event `sylius.order.pre_pay` is payment if completed
 
 ## Order Pre Pay (when an order receive payment)
 * `OrderShippingListener::processShipmentStates`
