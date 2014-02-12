@@ -12,9 +12,9 @@
 <tr>
  <td>Add item to cart</td>
  <td>cart</td>
- <td>new</td>
+ <td></td>
  <td>checkout</td>
- <td>checkout</td>
+ <td></td>
  <td>Payment and Shipment not created yet</td>
 </tr>
 <tr>
