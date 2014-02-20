@@ -9,6 +9,7 @@ git remote add upstream https://github.com/Sylius/Sylius.git
 git checkout -b translator-tools origin/translator-tools
 composer install
 echo "crowdin_api_key: our_secret_key\ncrowdin_project_identifier: sylius" >> app/config/parameters.yml
+echo "[user]\n\tname = SyliusBot\n\temail = contact@sylius.org" >> .git/config
 ```
 
 #### Synchronize SyliusBot/Sylius:translator-tools with Sylius/Sylius:master
