@@ -1,6 +1,12 @@
 ### Settings
 #### Fork SyliusBot/Sylius repository
-
+```
+git clone https://github.com/SyliusBot/Sylius.git /path/to/the/Sylius-Bot/fork/
+cd /path/to/the/Sylius-Bot/fork/
+git remote add upstream https://github.com/Sylius/Sylius.git
+git checkout -b translator-tools origin/translator-tools
+composer install
+```
 
 #### Sync SyliusBot/Sylius:translator-tools with Sylius/Sylius:master
 ```
@@ -16,9 +22,10 @@ git push origin translator-tools -f
 ### Update English files (from Github to Crowdin)
 
 ### Import Crowdin translations (from Crowdin to Github)
+Sync SyliusBot/Sylius:translator-tools with Sylius/Sylius:master. Then, launch the command to build the package, download and extract it :
 `php app/console translations:crowdin:extract -p /path/to/the/Sylius-Bot/fork/`
 
-At this stage, all Crowdin are updated on your filesystem. Now let's create a new branch and open a PR.
+At this stage, all Crowdin are updated on your filesystem. Let's create a new branch and open a PR.
 ```
 git add src/Sylius/Bundle/*/Resources/translations/*
 git stash
