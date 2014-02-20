@@ -29,4 +29,4 @@ git commit -m "Sync Crowdin translations"
 git push origin feature/sync
 ```
 
-Now let's open a PR ;)
+Now let's open a PR with the SyliusBot user ;)
