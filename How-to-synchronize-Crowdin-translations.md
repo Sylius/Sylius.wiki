@@ -1,4 +1,4 @@
-Crowdin synchronization has to be handled by our dear [SyliusBot](https://github.com/SyliusBot). This user has a [fork of Sylius](https://github.com/SyliusBot/Sylius). A branch called `translator-tools` exists on this fork. Its purpose is only to provide several scripts and commands ([CrowdinBundle](https://github.com/jjanvier/CrowdinBundle) is dependency of this branch) to ease synchronization. 
+Crowdin synchronization has to be handled by our dear [SyliusBot](https://github.com/SyliusBot). This user has a [fork of Sylius](https://github.com/SyliusBot/Sylius). A branch called `translator-tools` exists on this fork. Its purpose is only to provide several scripts and commands ([CrowdinBundle](https://github.com/jjanvier/CrowdinBundle) is a dependency of this branch) to ease synchronization. 
 
 ### Settings
 #### Fork SyliusBot/Sylius repository
