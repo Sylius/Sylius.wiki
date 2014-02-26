@@ -1,5 +1,5 @@
 ## Best practice
-```javascript
+
 ### String
 Use single quotes '' for strings
 ```javascript
