@@ -148,6 +148,7 @@ When saving a reference to this use _this.
     }
 ```
 
+```javascript
 // Cache your selectors inside of a variable which is BEGIN by a $
 var $elem = $("#elem");
 ```
