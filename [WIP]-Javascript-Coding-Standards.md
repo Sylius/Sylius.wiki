@@ -1,7 +1,5 @@
-## Best practice
-
 ### String
-Use single quotes '' for strings
+Use single quotes '' for strings:
 ```javascript
 // bad
 var name = "Bob Parr";
@@ -10,7 +8,7 @@ var name = "Bob Parr";
 var name = 'Bob Parr';
 ```
 ### Array
-Use the literal syntax for array creation
+Use the literal syntax for array creation:
 ```javascript
 // bad
 var items = new Array();
@@ -19,7 +17,7 @@ var items = new Array();
 var items = [];
 ```
 
-If you don't know array length use Array#push.
+If you don't know array length use `Array#push`.
 ```javascript
 var someStack = [];
 
@@ -30,7 +28,7 @@ someStack[someStack.length] = 'abracadabra';
 someStack.push('abracadabra');
 ```
 
-When you need to copy an array use Array#slice. jsPerf
+When you need to copy an array use `Array#slice`. jsPerf
 ```javascript
 var len = items.length,
     itemsCopy = [],
@@ -59,11 +57,11 @@ var items = getItems(),
     dragonball = 'z';
 ```
 
-
+```
 // Cache your selectors inside of a variable which is BEGIN by a $
 var $elem = $("#elem");
 ```
-## Jquery plugin template
+## jQuery plugin template
 ```javascript
 !function($){
     "use strict"
