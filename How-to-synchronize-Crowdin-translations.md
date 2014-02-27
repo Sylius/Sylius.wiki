@@ -29,7 +29,7 @@ git push origin translator-tools -f
 ### Import Crowdin translations (from Crowdin to Github)
 Synchronize SyliusBot/Sylius:translator-tools with Sylius/Sylius:master. Then, launch the command to build the package, download and extract it :
 ```
-php app/console crowdin:extract -p /path/to/the/Sylius-Bot/fork/ -c --header="# This file is part of the Sylius package.
+php app/console crowdin:extract -c -p /path/to/the/Sylius-Bot/fork/ --header="# This file is part of the Sylius package.
 # (c) Paweł Jędrzejewski
 
 "
