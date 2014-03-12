@@ -37,11 +37,11 @@ php app/console crowdin:extract -c -p /path/to/the/Sylius-Bot/fork/ --header="# 
 
 At this stage, all Crowdin are updated on your filesystem. Let's create a new branch and open a PR.
 ```
-git add src/Sylius/Bundle/*/Resources/translations/*
 git stash
 git checkout master
 git checkout -b feature/sync
 git stash apply
+git add src/Sylius/Bundle/*/Resources/translations/*
 git commit -m "Synchronize Crowdin translations" 
 git push origin feature/sync
 ```
