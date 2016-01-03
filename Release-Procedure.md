@@ -1,5 +1,3 @@
-# Sylius Release Procedure
-
 To release a new version of Sylius, one must complet the following steps:
 
 * Make sure to merge all pending bug fixes, which are ready to be included in the release;
