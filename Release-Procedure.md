@@ -1,7 +1,7 @@
 To release a new version of Sylius, one must complet the following steps:
 
 * Make sure to merge all pending bug fixes, which are ready to be included in the release;
-* Make sure that ``UPDATE.md`` contains the most important upgrade instructions;
+* Make sure that ``UPGRADE.md`` contains the most important upgrade instructions;
 * Make sure that ``CHANGELOG.md`` contains the most significant changes; 
 * Run the subtree split and verify that all repos have been successfully updated;
 * Verify that Sylius-Standard is ready;
